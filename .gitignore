@@ -1,0 +1,38 @@
+# Entornos virtuales
+venv/
+.env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivos compilados
+*.so
+*.pyd
+*.dll
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# JetBrains
+.idea/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Configuración local
+config.json
+
+# Caché
+.pytest_cache/
+.mypy_cache/

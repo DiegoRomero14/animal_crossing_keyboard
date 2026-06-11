@@ -1,0 +1,9 @@
+evdev==1.9.3
+keyboard==0.13.5
+pygame==2.6.1
+pynput==1.8.2
+PyQt6==6.11.0
+PyQt6-Qt6==6.11.1
+PyQt6_sip==13.11.1
+python-xlib==0.33
+six==1.17.0

@@ -1,0 +1,33 @@
+QWidget {
+    background-color: #dff5e1;
+}
+
+QLabel {
+    color: #4d5c2d;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+QPushButton {
+    background-color: #7bc96f;
+    border-radius: 12px;
+    padding: 10px;
+    color: white;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #69b85d;
+}
+
+QSlider::groove:horizontal {
+    height: 10px;
+    background: white;
+    border-radius: 5px;
+}
+
+QSlider::handle:horizontal {
+    width: 20px;
+    border-radius: 10px;
+    background: #7bc96f;
+}
